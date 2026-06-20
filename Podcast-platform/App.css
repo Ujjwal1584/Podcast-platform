@@ -1,0 +1,392 @@
+body{
+    background-color : black ;
+}
+
+.heading{
+    position : absolute ;
+    top : 10px ;
+    left : 270px ;
+}
+
+.greeting{
+    color : white ;
+    font-family : arial ;
+}
+.trending{
+    color : white ;
+    margin-top : -12px ;
+    font-weight : arial ;
+}
+
+.thumbnail{
+    margin-top : 30px ;
+    margin-left : 250px ;
+    height : 500px ;
+    width : 700px ;
+}
+
+.start-button{
+    padding : 15px 50px;
+    position : absolute ;
+    top : 430px ;
+    left : 765px ;
+    border-radius : 30px ;
+    background-color: black ;
+    border : none ;
+    color : white ;
+}
+
+.play{
+    height : 30px ;
+    margin-left : -20px ;
+    margin-bottom : -10px ;
+}
+
+.left-sidebar{
+    position : absolute ;
+    margin-top : 120px ;
+    margin-left : 50px ;
+    display : grid ;
+    gap : 70px ;
+    align-items: center ;
+    
+}
+.home{
+    height : 23px ;
+}
+
+.home:hover{
+    cursor : pointer ;
+}
+
+.music{
+    height : 20px ;
+    margin-left : 2px ;
+}
+
+.music:hover{
+    cursor : pointer ;
+}
+
+.like{
+    height :25px ;
+}
+
+.like:hover{
+  cursor : pointer ;
+}
+
+.upload{
+   height : 25px ;
+   margin-left : 2px ;
+}
+
+.upload:hover{
+    cursor : pointer ;
+}
+
+.setting{
+    height : 25px ;
+    margin-left : 5px ;
+    margin-top : 230px ;
+}
+.setting:hover{
+   cursor : pointer ;
+}
+
+.creator{
+    color : white ;
+    position : absolute ;
+    left : 260px ;
+    bottom : 250px ;
+    font-size : 25px ;
+}
+
+.podcasters{
+    margin-left : 250px ;
+    margin-top : 20px ;
+    display : flex ;
+    gap : 50px ;
+}
+
+.rogan{
+    height : 120px ;
+    width : 150px ;  
+}
+
+.joe-play-button{
+    height : 20px ;
+    position : absolute ; 
+    left : 370px;
+    bottom : 90px ; 
+
+}
+.name{
+    color : white ;
+    margin-left : 10px ;
+}
+
+.nikhil{
+    height : 120px ;
+}
+
+.nikhil-play-button{
+    height : 20px ;
+    position : absolute ; 
+    left : 580px;
+    bottom : 90px ; 
+}
+
+.ranveer{
+    height : 120px ;
+    width : 180px ;
+}
+
+.ranveer-play-button{
+    height : 20px ;
+    position : absolute ; 
+    left : 810px;
+    bottom : 90px ; 
+}
+
+.sehgal{
+    height : 120px ;
+    width : 200px ;
+}
+
+.sadhika-play-button{
+    height : 20px ;
+    position : absolute ; 
+    left : 1020px;
+    bottom : 90px ; 
+}
+
+.prakhar{
+    height : 120px ;
+    width : 150px ;
+}
+
+.prakhar-play-button{
+    height : 20px ;
+    position : absolute ; 
+    left : 1250px;
+    bottom : 90px ; 
+}
+
+.creator-name{
+    cursor : pointer ;
+}
+
+.right-upper-sidebar{
+  
+    align-items : center ;
+}
+.search{
+    color : rgb(18, 19, 18) ;
+    padding : 7px ;
+    width : 300px ;
+    border-radius : 20px ;
+    font-weight : bold ;
+    font-size : 15px ;
+    font-family : arial;
+    position : absolute ;
+    top : 35px ;
+    right : 150px ;
+    
+}
+.notification{
+    height : 30px ;
+    margin-left : 20px ;
+    background-color:  balck ;
+    border-radius: 20px ;
+    position : absolute ;
+    top : 35px ;
+    right : 100px ;
+   
+}
+
+.for-you{
+    color : white ;
+    font-family : arial ;
+    position : absolute ;
+    top : 90px ;
+    right : 340px ;
+}
+
+.view{
+   color : orange ;
+    position : absolute ;
+    top : 90px ;
+    right : 50px ;
+}
+.playlist{
+    position : absolute ;
+    top : 170px ;
+    right : 200px ;
+    display : grid ;
+    gap : 30px ;
+}
+.Ai-image{
+    height : 60px ;
+    border-radius : 20px ;
+}
+.ai-image-description{
+    color : white ;
+    margin-left : 50px ;
+}
+
+.education-image{
+    height : 40px ;
+    border-radius : 10px ;
+}
+
+.edu-image-description{
+    color : white ;
+    margin-left : 50px ;
+}
+
+.music-image{
+    height : 40px ;
+    border-radius : 10px ;
+}
+
+.music-image-description{
+    color : white ;
+    margin-left : 40px ;
+}
+
+.spiritual-image{
+    height : 40px ;
+    border-radius : 10px;
+}
+
+.spiritual-image-description{
+    color : white ;
+    margin-left : 40px ;
+}
+
+.image-description{
+    display : flex ;
+    cursor : pointer ;
+}
+
+.play-icon{
+    position : absolute ;
+    top : 185px ;
+    right : 50px ;
+    display : grid ;
+    gap : 65px ;
+
+}
+
+.play-button , .play-button2 , .play-button3, .play-button4{
+    height : 20px ;
+    cursor : pointer ;
+}
+
+
+.browse{
+    color : rgb(231, 121, 4);
+    position : absolute ;
+    top : 500px ;
+    right : 300px ;
+    font-size : 22px ;
+}
+
+
+.browse-button{
+    position : absolute ;
+    top : 570px ;
+    right : 305px ;
+    background-color: rgb(231, 121, 4);
+    padding : 5px 20px ;
+    color : white ;
+    border-radius : 20px ;
+    border : none;
+    cursor : pointer ;
+}
+
+.browse-button2{
+    position : absolute ;
+    top : 570px ;
+    right : 190px ;
+    padding : 5px 20px ;
+    border-radius : 20px ;
+    border : none ;
+    background-color: rgb(138, 136, 136);
+    font-weight : bold ;
+    cursor : pointer ;
+}
+
+ .browse-button3{
+    position : absolute ;
+    top : 570px ;
+    right : 60px ;
+    padding : 5px 20px ;
+    border-radius : 20px ;
+    border : none ;
+    background-color: rgb(138, 136, 136);
+    font-weight : bold ;
+    cursor : pointer ;
+}
+
+ .browse-button4{
+    position : absolute ;
+    top : 620px ;
+    right : 270px ;
+    padding : 5px 20px ;
+    border-radius : 20px ;
+    border : none ;
+    background-color: rgb(138, 136, 136);
+    font-weight : bold ;
+    cursor : pointer ;
+}
+
+.browse-button5{
+    position : absolute ;
+    top : 620px ;
+    right : 150px ;
+    padding : 5px 20px ;
+    border-radius : 20px ;
+    border : none ;
+    background-color: rgb(138, 136, 136);
+    font-weight : bold ;
+    cursor : pointer ;
+}
+
+.browse-button6{
+    position : absolute ;
+    top : 670px ;
+    right : 290px ;
+    padding : 5px 20px ;
+    border-radius : 20px ;
+    border : none ;
+    background-color: rgb(138, 136, 136);
+    font-weight : bold ;
+    cursor : pointer ;
+}
+
+.browse-button7{
+    position : absolute ;
+    top : 670px ;
+    right : 160px ;
+    padding : 5px 20px ;
+    border-radius : 20px ;
+    border : none ;
+    background-color: rgb(138, 136, 136);
+    font-weight : bold ;
+    cursor : pointer ;
+}
+
+.browse-button8{
+    position : absolute ;
+    top : 670px ;
+    right : 50px ;
+    padding : 5px 20px ;
+    border-radius : 20px ;
+    border : none ;
+    background-color: rgb(138, 136, 136);
+    font-weight : bold ;
+    cursor : pointer ;
+}
+
